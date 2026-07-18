@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GamesHub</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"> 
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="#" class="logo"><i class="fa-solid fa-gamepad"></i><span>GamesHub</span></a>
+            <div class="search-container"><i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="searchInput" placeholder="Search games..."  autocomplete="off">
+            </div>
+        </nav>
+    </header>
+
+
+    <section class="hero">
+
+        <div class="hero-image">
+            <img src="img/hero.png" alt="Gaming Illustration" onerror="this.style.display='none'">
+        </div>
+
+        <div class="hero-content">
+            <h1>Play. Compete. Have Fun.</h1>
+            <p>Enjoy a collection of classic browser games built with HTML, CSS, and JavaScript.</p>
+            <button class="hero-btn" id="heroPlayBtn"><i class="fa-solid fa-play"></i>Play Now</button>
+        </div>
+
+    </section>
+
+
+    <section class="games" id="gamesSection">
+        <div class="section-title">
+            <h2>All Games</h2>
+        </div>
+        
+        <div class="games-container">
+
+        <div class="game-card" data-game="guess" data-name="guess number">
+            <img src="assets/images/guess-number.jpg" alt="Guess Number" onerror="this.style.display='none'">
+            <div class="game-info">
+                <h3>Guess Number</h3>
+                <p>Find the hidden number using the hints before your attempts run out.</p>
+                <button class="play-btn"><i class="fa-solid fa-play"></i> Play</button>
+            </div>
+        </div>
+
+        <div class="game-card" data-game="tictactoe" data-name="tic tac toe">
+            <img src="assets/images/tictactoe.jpg" alt="Tic Tac Toe" onerror="this.style.display='none'">
+            <div class="game-info">
+                <h3>Tic Tac Toe</h3>
+                <p>Classic 2 player X's and O's. First to line up 3 wins.</p>
+                <button class="play-btn"><i class="fa-solid fa-play"></i> Play</button>
+            </div>
+        </div>
+
+        <div class="game-card" data-game="rps" data-name="rock paper scissors">
+            <img src="assets/images/rps.jpg" alt="Rock Paper Scissors" onerror="this.style.display='none'">
+            <div class="game-info">
+                <h3>Rock Paper Scissors</h3>
+                <p>Beat the computer in this classic hand game of chance.</p>
+                <button class="play-btn"><i class="fa-solid fa-play"></i> Play</button>
+            </div>
+        </div>
+
+        <div class="game-card" data-game="memory" data-name="memory match">
+            <img src="assets/images/memory.jpg" alt="Memory Match" onerror="this.style.display='none'">
+            <div class="game-info">
+                <h3>Memory Match</h3>
+                <p>Flip the cards and find every matching pair as fast as you can.</p>
+                <button class="play-btn"><i class="fa-solid fa-play"></i> Play</button>
+            </div>
+        </div>
+
+        </div>
+
+        <p id="noResults" class="no-results" style="display:none;">No games match your search.</p>
+
+    </section>
+
+<footer class="footer">
+
+    <p>&copy; 2026 Arcade Hub. All Rights Reserved.</p>
+    <div class="footer-links">
+        <a href="#"><i class="fa-brands fa-github"></i></a>
+        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+    </div>
+
+</footer>
+
+    <!-- Floating game panel -->
+    <div class="game-panel-overlay" id="gamePanelOverlay"></div>
+    <div class="game-panel" id="gamePanel">
+        <div class="game-panel-header">
+            <h3 id="gamePanelTitle">Game</h3>
+            <button class="game-panel-close" id="gamePanelClose"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="game-panel-body" id="gamePanelBody"></div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
